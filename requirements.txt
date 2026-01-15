@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+sentencepiece
+sacremoses
+ctranslate2
+gradio
+pandas
+scikit-learn
+accelrate
