@@ -1,12 +1,19 @@
-# Multilingual Transliteration Model
+# 🌐 Multilingual Transliteration Model
 
-This project implements a multilingual transliteration model (English -> Hindi, Bengali, Tamil) using a fine-tuned mT5 model. It focuses on optimization using CTranslate2 for fast inference and provides a Gradio-based web interface.
+This project implements a multilingual transliteration model (English → Hindi, Bengali, Tamil) using a fine-tuned mBart-50 model. It focuses on optimization using CTranslate2 for fast inference and provides a Gradio-based web interface.
 
-## Project Structure
-- `src/`: Source code for training, optimization, and deployment.
-- `data/`: Directory for storing datasets (train/test/val).
-- `models/`: Directory for saving trained and optimized models.
-- `requirements.txt`: Python dependencies.
+## 📋 Project Structure
+```
+├── src/                              # Source code
+│   ├── app.py                       # Gradio web interface
+│   ├── train.py                     # Model training
+│   ├── optimize.py                  # Model optimization with CTranslate2
+│   └── prepare_data.py              # Data preparation
+├── data/                            # Datasets (train/test/val)
+├── models/                          # Trained and optimized models
+├── requirements.txt                 # Python dependencies
+└── README.md                        # This file
+```
 
 ## Setup
 

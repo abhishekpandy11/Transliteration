@@ -7,4 +7,4 @@ ctranslate2
 gradio
 pandas
 scikit-learn
-accelrate
+accelerate
